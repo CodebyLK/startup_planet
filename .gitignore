@@ -1,0 +1,17 @@
+# Dependency directories
+node_modules/
+
+# Environment variables (You will likely use this later in the tutorial!)
+.env
+
+# IntelliJ/WebStorm project files (Since you are using IntelliJ!)
+.idea/
+*.iml
+
+# npm logs
+npm-debug.log*
+yarn-error.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db

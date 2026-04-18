@@ -1,0 +1,16 @@
+{
+  "name": "startup_planet",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node --watch server.js"
+  },
+  "keywords": [],
+  "author": "Lena",
+  "license": "ISC",
+  "description": "a dataset of the world's most promising startups",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
